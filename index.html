@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cacau Show Lopes Jandira — Presentes & Delivery</title>
+  <meta name="description" content="Cacau Show Lopes Jandira — Cestas, linha infantil, delivery e atendimento via WhatsApp. Presentes irresistíveis!" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#F7EFE7;       /* bege */
+      --choco:#442A1C;    /* marrom chocolate */
+      --cream:#FFF5E6;    /* off-white */
+      --gold:#C7A36F;     /* dourado */
+      --muted:#BDB0A6;
+      --glass: rgba(255,255,255,0.6);
+      --shadow: 0 6px 18px rgba(66,42,28,0.12);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:
+        radial-gradient(1000px 600px at 10% 10%, rgba(196,150,110,0.06), transparent 8%),
+        radial-gradient(800px 500px at 90% 90%, rgba(68,42,28,0.03), transparent 10%),
+        var(--bg);
+      color:var(--choco);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:28px 20px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .card {
+      width:100%;
+      max-width:720px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.78));
+      border-radius:26px;
+      padding:26px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(200,170,140,0.12);
+    }
+
+    .header {
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+    .logo {
+      width:84px;
+      height:84px;
+      border-radius:50%;
+      background:linear-gradient(135deg,var(--choco),var(--gold));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12), inset 0 -6px 18px rgba(255,255,255,0.04);
+      flex-shrink:0;
+    }
+    .logo img{width:70%; height:70%; object-fit:contain; border-radius:50%;}
+    .title {
+      display:flex;
+      flex-direction:column;
+      gap:4px;
+    }
+    .brand {
+      font-weight:800;
+      font-size:20px;
+      letter-spacing: -0.2px;
+      color:var(--choco);
+    }
+    .subtitle {
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .desc {
+      margin-top:16px;
+      padding:12px 14px;
+      background: linear-gradient(90deg, rgba(199,163,111,0.06), rgba(68,42,28,0.02));
+      border-radius:14px;
+      border: 1px solid rgba(199,163,111,0.08);
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .badge {
+      background:var(--gold);
+      color:var(--choco);
+      padding:6px 10px;
+      border-radius:12px;
+      font-weight:700;
+      font-size:13px;
+      box-shadow: 0 4px 12px rgba(199,163,111,0.14);
+    }
+
+    .links {
+      margin-top:18px;
+      display:grid;
+      gap:14px;
+    }
+
+    .btn {
+      display:flex;
+      gap:14px;
+      align-items:center;
+      padding:14px 16px;
+      border-radius:14px;
+      background:linear-gradient(180deg,var(--cream), #fff);
+      box-shadow: 0 8px 20px rgba(66,42,28,0.06);
+      border: 1px solid rgba(66,42,28,0.06);
+      text-decoration:none;
+      color:var(--choco);
+      font-weight:700;
+      transition: transform .14s ease, box-shadow .14s ease;
+      position:relative;
+      overflow:hidden;
+    }
+    .btn:hover{transform:translateY(-6px); box-shadow: 0 20px 36px rgba(66,42,28,0.12)}
+    .btn .icon {
+      width:46px;height:46px;border-radius:10px;
+      background:linear-gradient(135deg,var(--choco), rgba(68,42,28,0.9));
+      display:flex;align-items:center;justify-content:center;
+      color:var(--cream);
+      flex-shrink:0;
+      font-size:18px;
+      box-shadow: inset 0 -6px 10px rgba(0,0,0,0.12);
+    }
+    .btn .txt {display:flex;flex-direction:column;}
+    .btn .txt .t {font-size:15px}
+    .btn .txt .s {font-size:12px; color:var(--muted); font-weight:600}
+    .btn .chev {margin-left:auto; color:var(--muted)}
+
+    /* special styles */
+    .btn--primary { background: linear-gradient(90deg,var(--choco), #56392d); color:var(--cream); border: none; }
+    .btn--primary .icon { background: transparent; box-shadow:none; }
+    .btn--ghost { background:transparent; border:1px dashed rgba(66,42,28,0.06); }
+
+    .promo {
+      margin-top:18px;
+      padding:14px;
+      border-radius:14px;
+      background: linear-gradient(90deg, rgba(199,163,111,0.06), rgba(255,255,255,0.02));
+      display:flex;gap:12px;align-items:center;
+      border:1px solid rgba(199,163,111,0.06);
+    }
+    .promo .picon {
+      width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,var(--gold), #e6cfa0);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--choco)
+    }
+    .promo .ptext {font-weight:700}
+    .promo small {display:block;color:var(--muted); margin-top:6px; font-weight:600}
+
+    .footer {
+      margin-top:20px;
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+      align-items:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .socials {display:flex; gap:12px; margin-top:6px}
+    .socials a{color:var(--muted); text-decoration:none; font-weight:700; padding:8px 12px; border-radius:10px; background:rgba(0,0,0,0.02)}
+    @media (max-width:420px){
+      .logo{width:68px;height:68px}
+      .brand{font-size:18px}
+      .btn .icon{width:44px;height:44px}
+      .card{padding:18px}
+      body{padding:20px}
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="brandTitle">
+
+    <header class="header">
+      <div class="logo" aria-hidden="true">
+        <!-- Replace with your logo file if you have one. Keep size square. -->
+        <!-- Example: <img src="logo.png" alt="Cacau Show Lopes Jandira"> -->
+        <svg width="46" height="46" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="12" r="12" fill="#F7EFE7"/>
+          <path d="M7 12c0-2.761 2.239-5 5-5v10c-2.761 0-5-2.239-5-5z" fill="#442A1C"/>
+          <path d="M13 7c1.657 0 3 1.343 3 3s-1.343 3-3 3V7z" fill="#C7A36F"/>
+        </svg>
+      </div>
+
+      <div class="title">
+        <div id="brandTitle" class="brand">Cacau Show Lopes Jandira 🍫</div>
+        <div class="subtitle">Presentes, cestas e delivery — carinho em cada caixa</div>
+      </div>
+    </header>
+
+    <div class="desc" style="margin-top:16px;">
+      <div class="badge">Destaque</div>
+      <div style="flex:1">
+        <strong>Ofertas de hoje — Combo festa: 15% OFF</strong>
+        <div style="font-size:13px;color:var(--muted); margin-top:4px">Frete grátis pelo iFood acima de R$80 (somente hoje)</div>
+      </div>
+    </div>
+
+    <section class="links" aria-label="Links rápidos">
+
+      <!-- CTA: Cestas Premium -->
+      <a class="btn btn--primary" href="https://www.canva.com/design/DAFxpTmntd4/tBOZECZ3O0dviZrHk93NSA/view?utm_content=DAFxpTmntd4&utm_campaign=designshare&utm_medium=link&utm_source=editor#1" target="_blank" rel="noopener noreferrer" aria-label="Cestas Premium — clique para ver opções">
+        <div class="icon" aria-hidden="true">
+          <!-- gift icon -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 7h18v13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M21 7v-2a2 2 0 0 0-2-2c-.9 0-1.6.6-1.9 1.4L15 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M3 7v-2a2 2 0 0 1 2-2c.9 0 1.6.6 1.9 1.4L9 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="txt">
+          <div class="t">🎁 Cestas Premium</div>
+          <div class="s">Monte a sua — presente perfeito</div>
+        </div>
+        <div class="chev" aria-hidden="true">›</div>
+      </a>
+
+      <!-- Linha Infantil -->
+      <a class="btn" href="https://catalogoapp.mobi/b8e9a2bb-440b-47cf-a0b6-3e9a7b54c6c1" target="_blank" rel="noopener noreferrer" aria-label="Linha Infantil">
+        <div class="icon" aria-hidden="true" style="background:linear-gradient(135deg,#6fb0a3,#3b7a6b)">
+          <!-- baby icon -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="3" stroke="white" stroke-width="1.6"/>
+            <path d="M5 20c1-3 4-5 7-5s6 2 7 5" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="txt">
+          <div class="t">👶 Linha Infantil</div>
+          <div class="s">Presentes divertidos e seguros</div>
+        </div>
+        <div class="chev" aria-hidden="true">›</div>
+      </a>
+
+      <!-- iFood -->
+      <a class="btn" href="https://www.ifood.com.br/inicio" target="_blank" rel="noopener noreferrer" aria-label="Pedir pelo iFood">
+        <div class="icon" aria-hidden="true" style="background:linear-gradient(135deg,#e9423a,#c93b2e)">
+          <!-- heart/food icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 21s-7-4.5-7-10a7 7 0 0 1 14 0c0 5.5-7 10-7 10z" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="txt">
+          <div class="t">🚚 Peça pelo iFood</div>
+          <div class="s">Entrega rápida — confira o cardápio</div>
+        </div>
+        <div class="chev" aria-hidden="true">›</div>
+      </a>
+
+      <!-- WhatsApp -->
+      <a class="btn" href="https://api.whatsapp.com/message/ULFY5XEGCNKJM1?autoload=1&app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="Contato via WhatsApp">
+        <div class="icon" aria-hidden="true" style="background:linear-gradient(135deg,#25D366,#1DA851)">
+          <!-- whatsapp svg -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 12.05A9 9 0 1 0 11.95 3" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22 22l-4.35-1.15" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="txt">
+          <div class="t">💬 WhatsApp</div>
+          <div class="s">Atendimento rápido e catálogo</div>
+        </div>
+        <div class="chev" aria-hidden="true">›</div>
+      </a>
+
+    </section>
+
+    <div class="promo" role="region" aria-label="Promoção do dia">
+      <div class="picon">15%</div>
+      <div>
+        <div class="ptext">Promoção do Dia: Combo Festa — 15% OFF</div>
+        <small>Frete grátis via iFood para pedidos acima de R$80 • Só hoje</small>
+      </div>
+    </div>
+
+    <footer class="footer" role="contentinfo">
+      <div style="font-weight:700">Siga-nos</div>
+      <div class="socials" role="navigation" aria-label="Redes sociais">
+        <a href="https://instagram.com/cacaushowlopesjandira" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.instagram.com/cacaushowjandiralopes" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.canva.com/design/DAFxpTmntd4/tBOZECZ3O0dviZrHk93NSA/view?utm_content=DAFxpTmntd4&utm_campaign=designshare&utm_medium=link&utm_source=editor#1" target="_blank" rel="noopener noreferrer">Catálogo PDF</a>
+      </div>
+      <div style="font-size:12px;color:var(--muted);">© <span id="year"></span> Cacau Show Lopes Jandira</div>
+    </footer>
+
+  </main>
+
+  <script>
+    // Replace default placeholders with useful defaults on page
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // NOTE for the user: replace href="#" with your actual links:
+    // - Cestas Premium -> link to product page or form
+    // - Linha Infantil -> product category page
+    // - iFood -> your iFood restaurant URL
+    // - WhatsApp -> with your phone (format: https://wa.me/55<DDD><number>)
+    //
+    // Quick example WhatsApp: https://api.whatsapp.com/message/ULFY5XEGCNKJM1?autoload=1&app_absent=0
+  </script>
+</body>
+</html>
